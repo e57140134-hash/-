@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f5f5f7">
+  <title>Frame 17</title>
+  <link rel="stylesheet" href="css/frame-17.css">
+</head>
+<body>
+  <main class="phone">
+    <img class="screen" src="assets/images/frame-17.jpg" alt="帮我选的食物结果：米线">
+    <a class="back-link" href="index.html" aria-label="返回起始页面"></a>
+    <button class="hotspot more-button" type="button" aria-label="打开分享菜单"></button>
+    <button class="hotspot retry-button" type="button" aria-label="重新选择"></button>
+    <button class="hotspot share-button" type="button" aria-label="分享"></button>
+    <section class="share-modal" aria-label="分享菜单" hidden>
+      <img src="assets/images/frame-17-share.jpg" alt="分享好友或保存到本地">
+      <button class="hotspot close-share" type="button" aria-label="关闭分享菜单"></button>
+    </section>
+    <section class="retry-modal" aria-label="重新选择页面" tabindex="-1" hidden>
+      <img src="assets/images/frame-17-retry.jpg" alt="再试试，还是换点别的">
+      <button class="hotspot retry-back" type="button" aria-label="返回上一个页面"></button>
+      <div class="modal-moods" data-mood-group aria-label="选择用餐心情">
+        <button class="modal-mood" type="button" data-mood="casual" aria-pressed="false">
+          <span class="face">● ●</span><span>随便<br>吃点</span>
+        </button>
+        <button class="modal-mood is-selected" type="button" data-mood="unsure" aria-pressed="true">
+          <span class="face">● ●</span><span>正在<br>纠结</span>
+        </button>
+        <button class="modal-mood" type="button" data-mood="proper" aria-pressed="false">
+          <span class="face">● ●</span><span>整点<br>好的</span>
+        </button>
+      </div>
+      <button class="hotspot retry-choice" type="button" aria-label="重新选择食物"></button>
+    </section>
+    <section class="western-modal" aria-label="西餐结果页面" tabindex="-1" hidden>
+      <img src="assets/images/frame-17-western.png" alt="帮我选的食物结果：西餐">
+      <button class="hotspot western-back" type="button" aria-label="返回初始页面"></button>
+      <button class="hotspot western-reselect" type="button" aria-label="重新选择西餐"></button>
+      <button class="hotspot western-share" type="button" aria-label="分享西餐结果"></button>
+    </section>
+    <section class="western-retry-modal" aria-label="西餐重新选择页面" tabindex="-1" hidden>
+      <img src="assets/images/frame-17-western-retry.png" alt="再试试，顶部显示模糊的西餐">
+      <button class="hotspot western-retry-back" type="button" aria-label="返回西餐结果页面"></button>
+      <div class="modal-moods" data-mood-group aria-label="选择用餐心情">
+        <button class="modal-mood" type="button" data-mood="casual" aria-pressed="false">
+          <span class="face">● ●</span><span>随便<br>吃点</span>
+        </button>
+        <button class="modal-mood is-selected" type="button" data-mood="unsure" aria-pressed="true">
+          <span class="face">● ●</span><span>正在<br>纠结</span>
+        </button>
+        <button class="modal-mood" type="button" data-mood="proper" aria-pressed="false">
+          <span class="face">● ●</span><span>整点<br>好的</span>
+        </button>
+      </div>
+    </section>
+    <section class="western-share-modal" aria-label="西餐分享菜单" tabindex="-1" hidden>
+      <img src="assets/images/frame-17-western-share.png" alt="分享西餐结果">
+      <button class="hotspot western-share-close" type="button" aria-label="关闭西餐分享菜单"></button>
+    </section>
+  </main>
+  <script src="js/frame-17.js"></script>
+</body>
+</html>
